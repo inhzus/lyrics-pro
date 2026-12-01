@@ -44,7 +44,8 @@ const defaultPins = JSON.stringify(DEFAULT_PINNED_ARTISTS.map(artistPath));
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={SITE_NAME} />
-    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale" content={hans ? "zh_CN" : "zh_TW"} />
+    {scripts.page && <meta property="og:locale:alternate" content={hans ? "zh_TW" : "zh_CN"} />}
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
